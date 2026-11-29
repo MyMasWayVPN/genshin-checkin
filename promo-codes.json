@@ -18,6 +18,25 @@
     "first_seen": "21/11/2026, 05.06.04"
   },
   {
+    "kode": "ArchonsAnswers",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×40",
+      "Hero's Wit ×3",
+      "Mora ×30,000"
+    ],
+    "release": "15/11/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "29/11/2026, 12.30.07"
+  },
+  {
     "kode": "QYJWFB784MFL",
     "support_server": [
       "America",
