@@ -1,203 +1,203 @@
 ==================================================
 Daily Check-in Genshin
-Waktu: 02/12/2026, 21.18.30 WIB
+Waktu: 03/12/2026, 18.44.30 WIB
 Total akun: 49
 
 1. Amal Pasak (GENSHIN_ACCOUNT_1)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 2. wellbarudak (GENSHIN_ACCOUNT_2)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 3. usentio (GENSHIN_ACCOUNT_4)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 4. asrinuhayah (GENSHIN_ACCOUNT_5)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 5. andinikinasyah (GENSHIN_ACCOUNT_6)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 6. chuckberry314 (GENSHIN_ACCOUNT_7)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 7. Pnake4 (GENSHIN_ACCOUNT_8)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 8. sofiatuarifin (GENSHIN_ACCOUNT_9)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 9. yelankeqing (GENSHIN_ACCOUNT_10)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 10. icaleswari (GENSHIN_ACCOUNT_11)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 11. fazamulyana (GENSHIN_ACCOUNT_12)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 12. aadakamiiiooo (GENSHIN_ACCOUNT_13)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 13. rhialorenza (GENSHIN_ACCOUNT_14)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 14. suwaibatul (GENSHIN_ACCOUNT_15)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 15. ottolawson51 (GENSHIN_ACCOUNT_16)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 16. Iman Barbara (GENSHIN_ACCOUNT_17)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 17. Ulil Zero (GENSHIN_ACCOUNT_18)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 18. Luranfafi (GENSHIN_ACCOUNT_19)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 19. Arjuna Mahaprana (GENSHIN_ACCOUNT_20)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 20. andanang mahaputra (GENSHIN_ACCOUNT_21)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 21. Heni suhermi (GENSHIN_ACCOUNT_22)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 22. adesusilo (GENSHIN_ACCOUNT_23)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 23. entinemtim (GENSHIN_ACCOUNT_24)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 24. tilanakbar (GENSHIN_ACCOUNT_25)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 25. unarta2 (GENSHIN_ACCOUNT_26)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 26. aldomeier6 (GENSHIN_ACCOUNT_27)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 27. winmavinbentley (GENSHIN_ACCOUNT_28)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 28. syakilatunggadewi (GENSHIN_ACCOUNT_29)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 29. fahmiyahgandes (GENSHIN_ACCOUNT_30)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 30. wardojo10 (GENSHIN_ACCOUNT_31)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 31. johnnygoode526 (GENSHIN_ACCOUNT_32)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 32. retnokusumatamsi (GENSHIN_ACCOUNT_33)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 33. imaamm32 (GENSHIN_ACCOUNT_34)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 34. repannnn56 (GENSHIN_ACCOUNT_35)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 35. rejaaa71 (GENSHIN_ACCOUNT_36)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 36. dimasssssz67 (GENSHIN_ACCOUNT_37)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 37. elisaliguin (GENSHIN_ACCOUNT_38)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 38. widyaningsihumroniyah (GENSHIN_ACCOUNT_39)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 39. mumuhniumarni (GENSHIN_ACCOUNT_40)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 40. yusniahaufani (GENSHIN_ACCOUNT_41)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 41. arselairtilah (GENSHIN_ACCOUNT_42)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 42. zulianiwidi319 (GENSHIN_ACCOUNT_43)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 43. muhaniahbayuningrumi (GENSHIN_ACCOUNT_44)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 44. zakiarasyidd (GENSHIN_ACCOUNT_45)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 45. carissaelvna (GENSHIN_ACCOUNT_46)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 46. annathafanisa (GENSHIN_ACCOUNT_47)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 47. goestiayuu (GENSHIN_ACCOUNT_48)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 48. lionaavanisha (GENSHIN_ACCOUNT_49)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 49. fashaaramadan (GENSHIN_ACCOUNT_50)
 Status: BERHASIL
-Pesan: success | Total login: 2 | Hari ini: 2026-12-02
+Pesan: success | Total login: 3 | Hari ini: 2026-12-03
 
 Berhasil: 49
 Gagal: 0
