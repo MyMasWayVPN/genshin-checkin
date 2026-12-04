@@ -1,5 +1,98 @@
 [
   {
+    "kode": "BDDXLL2RKD9S",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×60",
+      "Adventurer's Experience ×5"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 01.41.02"
+  },
+  {
+    "kode": "THEWORLDSHELOVES",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Mystic Enhancement Ore ×10"
+    ],
+    "release": "04/12/2026",
+    "expired": "07/12/2026",
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 01.41.02"
+  },
+  {
+    "kode": "CRYOARCHONAFS",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Hero's Wit ×5"
+    ],
+    "release": "04/12/2026",
+    "expired": "07/12/2026",
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 01.41.02"
+  },
+  {
+    "kode": "THEHEADMAID",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Mora ×50,000"
+    ],
+    "release": "04/12/2026",
+    "expired": "07/12/2026",
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 01.41.02"
+  },
+  {
+    "kode": "AZHGG7H2ZQZS",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora ×10,000",
+      "Adventurer's Experience ×10",
+      "Fine Enhancement Ore ×5",
+      "Stir-Fried Fish Noodles ×5",
+      "Jueyun Chili Chicken ×5"
+    ],
+    "release": "25/11/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 01.41.02"
+  },
+  {
     "kode": "POYMANSXF877",
     "support_server": [
       "America",
@@ -18,25 +111,6 @@
     "first_seen": "21/11/2026, 05.06.04"
   },
   {
-    "kode": "ArchonsAnswers",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem ×40",
-      "Hero's Wit ×3",
-      "Mora ×30,000"
-    ],
-    "release": "15/11/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "03/12/2026, 19.15.56"
-  },
-  {
     "kode": "QYJWFB784MFL",
     "support_server": [
       "America",
@@ -53,27 +127,6 @@
     "status": true,
     "source": "Fandom",
     "first_seen": "14/11/2026, 11.50.21"
-  },
-  {
-    "kode": "MIJIQ23V2437",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Mora ×10,000",
-      "Adventurer's Experience ×10",
-      "Fine Enhancement Ore ×5",
-      "Stir-Fried Fish Noodles ×5",
-      "Jueyun Chili Chicken ×5"
-    ],
-    "release": "04/11/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "04/11/2026, 19.45.53"
   },
   {
     "kode": "CDOF4X83H7X2",
@@ -146,6 +199,46 @@
     "status": true,
     "source": "Fandom",
     "first_seen": "17/09/2026, 19.51.59"
+  },
+  {
+    "kode": "ArchonsAnswers",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×40",
+      "Hero's Wit ×3",
+      "Mora ×30,000"
+    ],
+    "release": "15/11/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "03/12/2026, 19.15.56"
+  },
+  {
+    "kode": "MIJIQ23V2437",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora ×10,000",
+      "Adventurer's Experience ×10",
+      "Fine Enhancement Ore ×5",
+      "Stir-Fried Fish Noodles ×5",
+      "Jueyun Chili Chicken ×5"
+    ],
+    "release": "04/11/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "04/11/2026, 19.45.53"
   },
   {
     "kode": "ARCHONSANSWERS",
