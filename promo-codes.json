@@ -1,5 +1,24 @@
 [
   {
+    "kode": "ANASTASYA",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora ×20,000",
+      "Hero's Wit ×2",
+      "Mystic Enhancement Ore ×2"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "05/12/2026, 09.14.14"
+  },
+  {
     "kode": "BDDXLL2RKD9S",
     "support_server": [
       "America",
