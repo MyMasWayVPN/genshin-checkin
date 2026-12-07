@@ -329,10 +329,42 @@ export async function redeemForAccount(account, cdkey, options = {}) {
    ========================================================================= */
 
 /**
+ * Menggabungkan ALL_SECRETS_JSON (dari GitHub Actions toJSON(secrets)) dengan process.env
+ * agar seluruh secret (termasuk GENSHIN_ACCOUNT_51+, GENSHIN_ACCOUNTS_1+, dll.) terbaca otomatis.
+ */
+export function getSecretEnv() {
+  const merged = {};
+  const rawAllSecrets = process.env.ALL_SECRETS_JSON?.trim();
+  if (rawAllSecrets) {
+    try {
+      const parsed = JSON.parse(rawAllSecrets);
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        for (const [key, val] of Object.entries(parsed)) {
+          if (typeof val === 'string' && val.trim()) {
+            merged[key] = val;
+          }
+        }
+      }
+    } catch {
+      // Abaikan jika ALL_SECRETS_JSON bukan JSON valid
+    }
+  }
+
+  for (const [key, val] of Object.entries(process.env)) {
+    if (typeof val === 'string' && val.trim()) {
+      merged[key] = val;
+    }
+  }
+
+  return merged;
+}
+
+/**
  * Validasi dan ambil environment variable wajib
  */
 export function getRequiredEnv(name) {
-  const value = process.env[name]?.trim();
+  const env = getSecretEnv();
+  const value = env[name]?.trim();
   if (!value) {
     throw new Error(`Secret ${name} belum diisi.`);
   }
@@ -369,15 +401,15 @@ export function parseJson(value, secretName) {
 /**
  * Ambil override LToken khusus dari secret terpisah jika ada
  */
-export function getLtokenOverride(secretName) {
-  return process.env[`${secretName}_LTOKEN`]?.trim();
+export function getLtokenOverride(secretName, env = getSecretEnv()) {
+  return env[`${secretName}_LTOKEN`]?.trim();
 }
 
 /**
  * Terapkan override token ke objek akun jika tersedia di environment
  */
-export function applyLtokenOverride(account, secretName) {
-  const overrideLtoken = getLtokenOverride(secretName);
+export function applyLtokenOverride(account, secretName, env = getSecretEnv()) {
+  const overrideLtoken = getLtokenOverride(secretName, env);
   if (overrideLtoken && typeof account === 'object' && account !== null) {
     account.ltoken = overrideLtoken;
   }
@@ -410,18 +442,19 @@ export function normalizeAccount(account, index, source = 'ENV', secretName = ''
 }
 
 /**
- * Membaca akun dari secret split GENSHIN_ACCOUNT_1 s/d GENSHIN_ACCOUNT_N
+ * Membaca akun dari secret split GENSHIN_ACCOUNT_1..N maupun GENSHIN_ACCOUNTS_1..N
  */
 export function loadSplitAccountSecrets(secretGroups = null) {
-  return Object.entries(process.env)
+  const env = getSecretEnv();
+  return Object.entries(env)
     .map(([key, value]) => {
-      const match = key.match(/^GENSHIN_ACCOUNT_(\d+)$/);
+      const match = key.match(/^GENSHIN_(ACCOUNTS?)_(\d+)$/);
       return match && value?.trim()
-        ? { index: Number(match[1]), value: value.trim(), secretName: key }
+        ? { prefix: match[1], index: Number(match[2]), value: value.trim(), secretName: key }
         : null;
     })
     .filter(Boolean)
-    .sort((a, b) => a.index - b.index)
+    .sort((a, b) => a.prefix.localeCompare(b.prefix) || a.index - b.index)
     .flatMap((item) => {
       const parsed = parseJson(item.value, item.secretName);
       const isArray = Array.isArray(parsed);
@@ -430,8 +463,9 @@ export function loadSplitAccountSecrets(secretGroups = null) {
 
       const accounts = list.map((acc, subIdx) => {
         const source = isArray ? `${item.secretName}[${subIdx + 1}]` : item.secretName;
+        const overrideKey = isArray ? `${item.secretName}_${subIdx + 1}` : item.secretName;
         const normalized = normalizeAccount(
-          applyLtokenOverride(acc, item.secretName),
+          applyLtokenOverride(acc, overrideKey, env),
           subIdx,
           source,
           item.secretName
@@ -451,7 +485,8 @@ export function loadSplitAccountSecrets(secretGroups = null) {
  * Membaca akun dari secret legacy GENSHIN_ACCOUNTS
  */
 export function loadLegacyAccountsSecret(secretGroups = null) {
-  const rawAccounts = process.env.GENSHIN_ACCOUNTS?.trim();
+  const env = getSecretEnv();
+  const rawAccounts = env.GENSHIN_ACCOUNTS?.trim();
   if (!rawAccounts) return [];
 
   const parsed = parseJson(rawAccounts, 'GENSHIN_ACCOUNTS');
@@ -463,7 +498,7 @@ export function loadLegacyAccountsSecret(secretGroups = null) {
     const source = isArray ? `GENSHIN_ACCOUNTS[${index + 1}]` : 'GENSHIN_ACCOUNTS';
     const overrideKey = `GENSHIN_ACCOUNTS_${index + 1}`;
     const normalized = normalizeAccount(
-      applyLtokenOverride(acc, overrideKey),
+      applyLtokenOverride(acc, overrideKey, env),
       index,
       source,
       'GENSHIN_ACCOUNTS'
@@ -487,7 +522,7 @@ export function loadAccounts(secretGroups = null) {
   const accounts = [...legacyAccounts, ...splitAccounts];
 
   if (accounts.length === 0) {
-    throw new Error('Isi minimal 1 akun lewat GENSHIN_ACCOUNTS atau GENSHIN_ACCOUNT_1.');
+    throw new Error('Isi minimal 1 akun lewat GENSHIN_ACCOUNTS, GENSHIN_ACCOUNTS_1, atau GENSHIN_ACCOUNT_1.');
   }
 
   return accounts;
