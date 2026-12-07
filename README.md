@@ -1,6 +1,6 @@
 # Genshin Daily Check-in & Auto-Redeem
 
-Automasi harian Genshin Impact menggunakan GitHub Actions dengan rotasi User-Agent, auto-redeem kode promo multi-akun paralel, serta auto-clean untuk token kedaluwarsa.
+Automasi harian Genshin Impact menggunakan GitHub Actions dengan rotasi User-Agent, proteksi anti-rate limit (jeda dinamis & auto-retry HTTP 429), pemantauan kode promo otomatis, serta notifikasi laporan ke Telegram.
 
 ---
 
@@ -8,16 +8,17 @@ Automasi harian Genshin Impact menggunakan GitHub Actions dengan rotasi User-Age
 
 1. **Daily Check-in** (`scripts/daily-checkin.js`)
    - Berjalan otomatis setiap hari pukul **00:00 WIB** (`17:00 UTC`).
-   - Rotasi User-Agent modern pada setiap request API.
-   - Deteksi akun mati/expired otomatis (lapor ke Telegram + pembersihan secret).
+   - Eksekusi sekuensial dengan jeda acak **3–5 detik** antar-akun dan **auto-retry exponential backoff** jika terkena HTTP 429 (*Too Many Requests*).
+   - Deteksi otomatis akun bermasalah/token expired dengan ringkasan peringatan di laporan Telegram.
 
 2. **Monitor Kode Promo & Auto-Redeem** (`scripts/promo-codes.js`)
-   - Memantau wiki Fandom setiap **5 jam** (`0 */5 * * *`).
-   - Setiap ada kode baru: **langsung auto-redeem** ke semua akun terdaftar secara paralel (hanya butuh ~50 detik untuk puluhan akun).
-   - Cooldown aman 5.5 detik per akun dengan auto-retry.
+   - Memantau kode promo baru setiap **5 jam** (`0 */5 * * *`) dari **Game8** (Primary, dengan fallback Jina AI Reader & Fandom Wiki).
+   - **Auto-Purge Expired:** Kode yang sudah kedaluwarsa otomatis dihapus dari `promo-codes.json` setiap kali sinkronisasi berjalan.
+   - Setiap ada kode baru, langsung melakukan auto-redeem ke semua akun terdaftar secara sekuensial (jeda **5.5 detik** antar-kode + **3–5 detik** antar-akun + auto-retry HTTP 429 & cooldown `-2016`).
 
 3. **Manual Redeem Codes** (`scripts/redeem-codes.js`)
    - Jalankan klaim kode redeem tertentu atau semua kode aktif kapan saja lewat menu **Actions** (`workflow_dispatch`).
+   - Dilengkapi perlindungan anti-rate limit yang sama (sekuensial, jeda dinamis, dan auto-retry).
 
 ---
 
@@ -25,20 +26,24 @@ Automasi harian Genshin Impact menggunakan GitHub Actions dengan rotasi User-Age
 
 Buka repositori di GitHub: **Settings** -> **Secrets and variables** -> **Actions** -> **New repository secret**.
 
+Seluruh workflow membaca secret secara dinamis melalui `ALL_SECRETS_JSON: ${{ toJSON(secrets) }}`, sehingga kamu **tidak perlu mengedit file `.yml`** saat menambah jumlah akun.
+
 | Secret Name | Wajib | Keterangan |
 | :--- | :---: | :--- |
 | `BOT_TOKEN` | Ya | Token bot dari [@BotFather](https://t.me/BotFather) |
 | `TELEGRAM_CHAT_ID` | Ya | ID chat/grup tujuan notifikasi |
-| `GENSHIN_ACCOUNT_1` s/d `50` | Opsional* | Format 1 akun per secret (disarankan) |
-| `GENSHIN_ACCOUNTS` | Opsional* | Format array (bisa memuat puluhan/ratusan akun tanpa batas) |
-| `GH_PAT` | Opsional | GitHub Personal Access Token (scope `repo`) untuk fitur auto-update/delete secret akun mati |
+| `GENSHIN_ACCOUNT_1`, `2`, ..., `N` | Opsional* | Format 1 akun (atau array) per secret, tanpa batas angka (`51+` otomatis terbaca) |
+| `GENSHIN_ACCOUNTS` | Opsional* | Format array JSON berisi banyak akun sekaligus |
+| `GENSHIN_ACCOUNTS_1`, `2`, ..., `N` | Opsional* | Format multi-batch array JSON (disarankan jika memiliki puluhan/ratusan akun) |
 
-*\*Wajib mengisi minimal salah satu antara `GENSHIN_ACCOUNT_1` atau `GENSHIN_ACCOUNTS`.*
+*\*Wajib mengisi minimal salah satu antara `GENSHIN_ACCOUNT_1`, `GENSHIN_ACCOUNTS`, atau `GENSHIN_ACCOUNTS_1`.*
+
+> **Catatan Batas Secret GitHub:** GitHub membatasi maksimal **100 repository secrets** per repo. Jika memiliki banyak akun (50+), disarankan mengelompokkannya dalam format array pada `GENSHIN_ACCOUNTS`, `GENSHIN_ACCOUNTS_1`, `GENSHIN_ACCOUNTS_2`, dst.
 
 ### Format Data Akun
 
-**Opsi 1: 1 Secret per Akun (Disarankan)**
-Nama secret: `GENSHIN_ACCOUNT_1`, `GENSHIN_ACCOUNT_2`, dst.
+**Opsi 1: 1 Secret per Akun**
+Nama secret: `GENSHIN_ACCOUNT_1`, `GENSHIN_ACCOUNT_2`, ..., `GENSHIN_ACCOUNT_51`, dst.
 ```json
 {
   "name": "Akun Utama",
@@ -47,8 +52,8 @@ Nama secret: `GENSHIN_ACCOUNT_1`, `GENSHIN_ACCOUNT_2`, dst.
 }
 ```
 
-**Opsi 2: Array Akun dalam 1 Secret**
-Nama secret: `GENSHIN_ACCOUNTS`
+**Opsi 2: Array Akun dalam 1 atau Beberapa Secret (Hemat Slot Secret)**
+Nama secret: `GENSHIN_ACCOUNTS`, `GENSHIN_ACCOUNTS_1`, `GENSHIN_ACCOUNTS_2`, dst.
 ```json
 [
   {
@@ -65,21 +70,10 @@ Nama secret: `GENSHIN_ACCOUNTS`
 ```
 
 ### Override LToken Cepat
-Jika `ltoken` kedaluwarsa tanpa ingin mengedit JSON:
-- Untuk `GENSHIN_ACCOUNT_3`: Buat secret `GENSHIN_ACCOUNT_3_LTOKEN` = `v2_token_baru`
-- Untuk array ke-2 di `GENSHIN_ACCOUNTS`: Buat secret `GENSHIN_ACCOUNTS_2_LTOKEN` = `v2_token_baru`
-
----
-
-## Fitur Auto-Delete / Auto-Update Akun Mati
-
-Saat daily check-in mendeteksi token akun sudah expired atau karakter tidak ditemukan:
-- **Akun Satuan (`GENSHIN_ACCOUNT_X`)**: Secret langsung dihapus otomatis dari GitHub jika `GH_PAT` dipasang.
-- **Akun Array (`GENSHIN_ACCOUNTS`)**: Hanya akun mati yang dibuang; sisa akun aktif akan disimpan kembali ke secret secara otomatis.
-- **Notifikasi Telegram**: Jika `GH_PAT` tidak diset, bot mengirimkan teks JSON array yang sudah bersih langsung ke chat Telegram agar bisa langsung disalin-tempel manual.
-
-> **Cara Buat GH_PAT (Opsional):**
-> Masuk ke GitHub Profile -> **Settings** -> **Developer Settings** -> **Personal Access Tokens (Tokens classic)** -> **Generate new token**. Centang izin **`repo`**, simpan, dan masukkan tokennya ke Secret `GH_PAT`.
+Jika `ltoken` kedaluwarsa dan ingin menggantinya tanpa mengedit JSON utama:
+- Untuk `GENSHIN_ACCOUNT_3` (objek tunggal): buat secret `GENSHIN_ACCOUNT_3_LTOKEN` = `v2_token_baru`
+- Untuk elemen ke-2 di `GENSHIN_ACCOUNTS`: buat secret `GENSHIN_ACCOUNTS_2_LTOKEN` = `v2_token_baru`
+- Untuk elemen ke-2 di array `GENSHIN_ACCOUNTS_1`: buat secret `GENSHIN_ACCOUNTS_1_2_LTOKEN` = `v2_token_baru`
 
 ---
 
@@ -104,5 +98,5 @@ node scripts/redeem-codes.js GENSHIN2026 PRIMODONNA
 ## Log & Output
 
 - `log.txt`: Menyimpan riwayat hasil daily check-in terakhir.
-- `promo-codes.json`: Menyimpan database daftar kode promo Genshin yang aktif.
+- `promo-codes.json`: Menyimpan daftar kode promo Genshin yang masih aktif (kode expired otomatis dihapus saat sinkronisasi).
 - Kedua file diperbarui dan di-commit otomatis oleh GitHub Actions.
