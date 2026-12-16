@@ -1,5 +1,44 @@
 [
   {
+    "kode": "TsaritsasCallToArms",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×40",
+      "Mora ×20,000",
+      "Hero's Wit ×3"
+    ],
+    "release": "16/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "16/12/2026, 22.47.19"
+  },
+  {
+    "kode": "AmongSnezhnaya",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora ×20,000",
+      "Hero's Wit ×3",
+      "Rimecurrant Ice Cream",
+      "Mint Jelly"
+    ],
+    "release": "16/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "16/12/2026, 22.47.19"
+  },
+  {
     "kode": "GS73XIABBB",
     "support_server": [
       "America",
