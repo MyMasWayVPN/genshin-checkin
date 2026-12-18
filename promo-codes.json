@@ -8,69 +8,15 @@
       "TW/HK/Macao"
     ],
     "reward": [
-      "Primogem x40",
-      "Mora x20000",
-      "Hero's Wit x20000"
+      "Primogem ×40",
+      "Mora ×20,000",
+      "Hero's Wit ×3"
     ],
     "release": "16/12/2026",
     "expired": null,
     "status": true,
-    "source": "Game8",
+    "source": "Fandom",
     "first_seen": "16/12/2026, 22.47.19"
-  },
-  {
-    "kode": "BDDXLL2RKD9S",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem x60",
-      "Adventurer's Experience x5"
-    ],
-    "release": "04/12/2026",
-    "expired": null,
-    "status": true,
-    "source": "Game8",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
-    "kode": "PJ2KEBRAYSRM",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem x60",
-      "Adventurer's Experience x5"
-    ],
-    "release": "23/10/2026",
-    "expired": null,
-    "status": true,
-    "source": "Game8",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
-    "kode": "GENSHINGIFT",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem x50",
-      "Hero's Wit x3"
-    ],
-    "release": null,
-    "expired": null,
-    "status": true,
-    "source": "Game8",
-    "first_seen": "15/12/2026, 14.17.41"
   },
   {
     "kode": "AmongSnezhnaya",
@@ -129,6 +75,78 @@
     "status": true,
     "source": "Fandom",
     "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "BDDXLL2RKD9S",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×60",
+      "Adventurer's Experience ×5"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "THEWORLDSHELOVES",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Mystic Enhancement Ore ×10"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "18/12/2026, 10.52.05"
+  },
+  {
+    "kode": "CRYOARCHONAFS",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Hero's Wit ×5"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "18/12/2026, 10.52.05"
+  },
+  {
+    "kode": "THEHEADMAID",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×100",
+      "Mora ×50,000"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "18/12/2026, 10.52.05"
   },
   {
     "kode": "AZHGG7H2ZQZS",
@@ -209,6 +227,24 @@
     "first_seen": "14/12/2026, 12.51.42"
   },
   {
+    "kode": "PJ2KEBRAYSRM",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×60",
+      "Adventurer's Experience ×5"
+    ],
+    "release": "23/10/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
     "kode": "2BJ64QRZ7RT8",
     "support_server": [
       "America",
@@ -240,5 +276,23 @@
     "status": true,
     "source": "Fandom",
     "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "GENSHINGIFT",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem x50",
+      "Hero's Wit x3"
+    ],
+    "release": null,
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "15/12/2026, 14.17.41"
   }
 ]
