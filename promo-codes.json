@@ -116,6 +116,57 @@
     "first_seen": "14/12/2026, 12.51.42"
   },
   {
+    "kode": "QYJWFB784MFL",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×60",
+      "Adventurer's Experience ×5"
+    ],
+    "release": "08/11/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "PJ2KEBRAYSRM",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×60",
+      "Adventurer's Experience ×5"
+    ],
+    "release": "23/10/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "YuanShen",
+    "support_server": [
+      "China"
+    ],
+    "reward": [
+      "Primogem ×50",
+      "Hero's Wit ×3"
+    ],
+    "release": "10/11/2020",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
     "kode": "AZHGG7H2ZQZS",
     "support_server": [
       "America",
@@ -155,24 +206,6 @@
     "first_seen": "14/12/2026, 12.51.42"
   },
   {
-    "kode": "QYJWFB784MFL",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem ×60",
-      "Adventurer's Experience ×5"
-    ],
-    "release": "08/11/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
     "kode": "CDOF4X83H7X2",
     "support_server": [
       "America",
@@ -188,39 +221,6 @@
       "Jueyun Chili Chicken ×5"
     ],
     "release": "04/11/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
-    "kode": "PJ2KEBRAYSRM",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem ×60",
-      "Adventurer's Experience ×5"
-    ],
-    "release": "23/10/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
-    "kode": "YuanShen",
-    "support_server": [
-      "China"
-    ],
-    "reward": [
-      "Primogem ×50",
-      "Hero's Wit ×3"
-    ],
-    "release": "10/11/2020",
     "expired": null,
     "status": true,
     "source": "Fandom",
