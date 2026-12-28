@@ -1,5 +1,28 @@
 [
   {
+    "kode": "HappyNewYear",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora ×20,000",
+      "Grace of Everwinter ×1",
+      "Hero's Wit ×3",
+      "Order of the Morning ×1",
+      "Hoarfrost Soup ×1",
+      "Iridescent Aria ×1",
+      "\"Energy-Replenishing Meal\" ×1"
+    ],
+    "release": "27/12/2026",
+    "expired": "10/01/2027",
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "28/12/2026, 11.41.40"
+  },
+  {
     "kode": "ULBBS93Q1I7R",
     "support_server": [
       "America",
