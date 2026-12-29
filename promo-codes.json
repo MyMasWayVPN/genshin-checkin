@@ -1,5 +1,24 @@
 [
   {
+    "kode": "Tsaritsa",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem ×30",
+      "Mora ×20,000",
+      "Hero's Wit ×2"
+    ],
+    "release": "29/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Fandom",
+    "first_seen": "29/12/2026, 20.17.24"
+  },
+  {
     "kode": "HappyNewYear",
     "support_server": [
       "America",
