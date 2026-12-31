@@ -8,15 +8,148 @@
       "TW/HK/Macao"
     ],
     "reward": [
-      "Primogem ×30",
-      "Mora ×20,000",
-      "Hero's Wit ×2"
+      "Primogem x30",
+      "Mora x20000",
+      "Hero's Wit x2"
     ],
-    "release": "29/12/2026",
-    "expired": "30/01/2027",
+    "release": "31/12/2026",
+    "expired": null,
     "status": true,
-    "source": "Fandom",
+    "source": "Game8",
     "first_seen": "29/12/2026, 20.17.24"
+  },
+  {
+    "kode": "HAPPYNEWYEAR",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora x20000",
+      "Hero's Wit x3"
+    ],
+    "release": "31/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "31/12/2026, 19.52.57"
+  },
+  {
+    "kode": "ULBBS93Q1I7R",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora x20000",
+      "Adventurer's Experience x10",
+      "Fine Enhancement Ore x5",
+      "Stir-Fried Fish Noodles x5",
+      "Jueyun Chili Chicken x5"
+    ],
+    "release": "31/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "19/12/2026, 17.27.05"
+  },
+  {
+    "kode": "AmongSnezhnaya",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora x20000",
+      "Hero's Wit x3",
+      "Rimecurrant Ice Cream x1",
+      "Mint Jelly x1"
+    ],
+    "release": "31/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "16/12/2026, 22.47.19"
+  },
+  {
+    "kode": "Anastasya",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Mora x20000",
+      "Hero's Wit x2",
+      "Mystic Enhancement Ore x2"
+    ],
+    "release": "31/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "31/12/2026, 19.52.57"
+  },
+  {
+    "kode": "TsaritsasCallToArms",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem x40",
+      "Mora x20000",
+      "Hero's Wit x2"
+    ],
+    "release": "16/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "16/12/2026, 22.47.19"
+  },
+  {
+    "kode": "BDDXLL2RKD9S",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem x60",
+      "Adventurer's Experience x5"
+    ],
+    "release": "04/12/2026",
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "14/12/2026, 12.51.42"
+  },
+  {
+    "kode": "GENSHINGIFT",
+    "support_server": [
+      "America",
+      "Europe",
+      "Asia",
+      "TW/HK/Macao"
+    ],
+    "reward": [
+      "Primogem x50",
+      "Hero's Wit x3"
+    ],
+    "release": null,
+    "expired": null,
+    "status": true,
+    "source": "Game8",
+    "first_seen": "15/12/2026, 14.17.41"
   },
   {
     "kode": "HappyNewYear",
@@ -40,66 +173,6 @@
     "status": true,
     "source": "Fandom",
     "first_seen": "28/12/2026, 11.41.40"
-  },
-  {
-    "kode": "ULBBS93Q1I7R",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Mora ×10,000",
-      "Adventurer's Experience ×10",
-      "Fine Enhancement Ore ×5",
-      "Stir-Fried Fish Noodles ×5",
-      "Jueyun Chili Chicken ×5"
-    ],
-    "release": "16/12/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "19/12/2026, 17.27.05"
-  },
-  {
-    "kode": "TsaritsasCallToArms",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem ×40",
-      "Mora ×20,000",
-      "Hero's Wit ×3"
-    ],
-    "release": "16/12/2026",
-    "expired": "15/01/2027",
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "16/12/2026, 22.47.19"
-  },
-  {
-    "kode": "AmongSnezhnaya",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Mora ×20,000",
-      "Hero's Wit ×3",
-      "Rimecurrant Ice Cream ×1",
-      "Mint Jelly ×1"
-    ],
-    "release": "16/12/2026",
-    "expired": null,
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "16/12/2026, 22.47.19"
   },
   {
     "kode": "GS73XIABBB",
@@ -140,24 +213,6 @@
     "first_seen": "14/12/2026, 12.51.42"
   },
   {
-    "kode": "BDDXLL2RKD9S",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem ×60",
-      "Adventurer's Experience ×5"
-    ],
-    "release": "04/12/2026",
-    "expired": "12/02/2027",
-    "status": true,
-    "source": "Fandom",
-    "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
     "kode": "YuanShen",
     "support_server": [
       "China"
@@ -189,24 +244,6 @@
     "status": true,
     "source": "Game8",
     "first_seen": "14/12/2026, 12.51.42"
-  },
-  {
-    "kode": "GENSHINGIFT",
-    "support_server": [
-      "America",
-      "Europe",
-      "Asia",
-      "TW/HK/Macao"
-    ],
-    "reward": [
-      "Primogem x50",
-      "Hero's Wit x3"
-    ],
-    "release": null,
-    "expired": null,
-    "status": true,
-    "source": "Game8",
-    "first_seen": "15/12/2026, 14.17.41"
   },
   {
     "kode": "QYJWFB784MFL",
